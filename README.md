@@ -1,66 +1,106 @@
 <div align="center">
 
-![Cloud Lab - nuvens animadas](./assets/cloud-lab.svg)
+<img src="./assets/cloud-lab.svg" alt="Cloud Lab | Thiago Pimentel" width="100%" />
 
-# ☁️ Thiago Pimentel | Cloud Lab
+<br/>
 
-**Desenvolvimento de soluções digitais • Automação • Dados • IA**
+# Thiago Pimentel
 
-*Transformando desafios operacionais em soluções simples, inteligentes e acessíveis.*
+**Soluções digitais · Automação · Dados · Inteligência Artificial**
 
-![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=3200&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Menos+processos+manuais%2C+mais+solu%C3%A7%C3%B5es.;Automa%C3%A7%C3%B5es+%7C+Dashboards+%7C+Web+Apps;Criando+ferramentas+para+problemas+reais.)
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1100&color=38BDF8&center=true&vCenter=true&width=650&lines=Criando+ferramentas+para+problemas+reais.;Menos+complexidade.+Mais+produtividade.;Ideias+que+viram+solu%C3%A7%C3%B5es." alt="Mensagens animadas sobre desenvolvimento" />
+
+<br/>
+
+<img src="https://img.shields.io/badge/FOCO-SOLU%C3%87%C3%95ES%20REAIS-0F172A?style=for-the-badge&labelColor=0284C7" alt="Foco em soluções reais" />
+<img src="https://img.shields.io/badge/AMBIENTE-V1%20%2F%20V3-0F172A?style=for-the-badge&labelColor=0369A1" alt="Ambiente V1 e V3" />
+<img src="https://img.shields.io/badge/PROJETOS-COLABORATIVOS-0F172A?style=for-the-badge&labelColor=4338CA" alt="Projetos colaborativos" />
 
 </div>
 
 ---
 
-## 👋 Sobre mim
+<div align="center">
 
-Olá sou **Thiago Pimentel**, beleza!
+## CLOUD SOLUTIONS
 
-Atuando com sistemas da **NoPaper / Ágape Consultoria**, incluindo **V1 e V3** sistemas voltado a abertura, protocolos, tramitações e assinaturas digitais tanto para administrativo quanto legislativo, com desafios do cotidiano como ponto de partida para criar ferramentas que simplificam tarefas, melhoram fluxos de trabalho e facilitam o acesso a informações.
+**Um laboratório independente de ferramentas criadas para simplificar rotinas e resolver desafios operacionais.**
 
-- 🤖 Pós-graduação em **Inteligência Artificial e Machine Learning** em andamento.
-- 🛡️ Formação especializada em **Cibersegurança pela InfoSec**.
-- 🚀 Fundador da **Stando**, iniciativa independente na área de tecnologia.
-- 💡 Com a filosofia: **tecnologia boa é aquela que descomplica**.
+</div>
 
-## 🧰 O que você vai encontra aqui
-
-|     Área       | O que desenvolvo                                                |
-|     :--        |                      :--                                        |
-| **Automações** | Scripts e fluxos para reduzir atividades repetitivas.           |
-| **Dashboards** | Painéis e relatórios visuais acessíveis pelo navegador.         |
-| **Web Apps**   | Ferramentas simples para uso no dia a dia.                      |
-| **V1 / V3**     | Utilitários auxiliares para rotinas com sistemas corporativos. |
-| **IA aplicada** | Experimentos e soluções com inteligência artificial generativa.|
-| **Laboratório** | Protótipos, melhorias e projetos abertos à colaboração.        |
-
-## 🚀 Projetos em destaque
-
-> 📌 **Em construção:** esta seção receberá links dos projetos conforme forem publicados.
-
-<!-- Substitua os exemplos abaixo pelos nomes e links reais dos repositórios. -->
-
-- **⚙️ Automações V1/V3:** scripts e ferramentas de produtividade.
-- **📊 Dashboards operacionais:** consultas visuais e indicadores.
-- **🌐 Ferramentas web:** soluções práticas acessíveis pelo navegador.
-
-## 🤝 Colaboração
-
-Este é um espaço **independente de desenvolvimento e experimentação pessoal**. Crio ferramentas inicialmente para minhas próprias necessidades, mas sugestões, issues e pull requests são bem-vindos.
-
-> **Nota:** este perfil não é um canal oficial da NoPaper ou da Ágape Consultoria. Projetos públicos devem respeitar permissões, confidencialidade e propriedade intelectual.
-
-## 📬 Contato
-
-Quer sugerir uma melhoria, conversar sobre uma solução ou contribuir? **Abra uma issue no repositório correspondente** ou entre em contato pelo meu [perfil no GitHub](https://github.com/PimenThago).
+<table>
+<tr>
+<td align="center" width="50%">
+<img src="./assets/automation.svg" alt="Ícone de automação" width="76" /><br/>
+<strong>AUTOMAÇÕES</strong><br/>
+<sub>Scripts e fluxos para reduzir tarefas repetitivas.</sub><br/><br/>
+<code>Em preparação</code>
+</td>
+<td align="center" width="50%">
+<img src="./assets/dashboard.svg" alt="Ícone de dashboard" width="76" /><br/>
+<strong>DASHBOARDS & DADOS</strong><br/>
+<sub>Painéis visuais e relatórios acessíveis pelo navegador.</sub><br/><br/>
+<code>Em preparação</code>
+</td>
+</tr>
+<tr>
+<td align="center" width="50%">
+<img src="./assets/cloud-tools.svg" alt="Ícone de ferramentas em nuvem" width="76" /><br/>
+<strong>FERRAMENTAS V1 / V3</strong><br/>
+<sub>Utilitários para facilitar o uso de sistemas corporativos.</sub><br/><br/>
+<code>Em preparação</code>
+</td>
+<td align="center" width="50%">
+<img src="./assets/ai.svg" alt="Ícone de inteligência artificial" width="76" /><br/>
+<strong>IA & EXPERIMENTOS</strong><br/>
+<sub>Prototipação e soluções com inteligência artificial.</sub><br/><br/>
+<code>Em preparação</code>
+</td>
+</tr>
+</table>
 
 <div align="center">
 
-![GitHub followers](https://img.shields.io/github/followers/PimenThago?style=for-the-badge&logo=github&color=0ea5e9&labelColor=0f172a)
-![GitHub stars](https://img.shields.io/github/stars/PimenThago?style=for-the-badge&logo=github&color=8b5cf6&labelColor=0f172a)
+<sub>Os cards serão conectados aos repositórios e às aplicações quando estiverem publicados.</sub>
 
-<sub>☁️ Feito com curiosidade, código e vontade de descomplicar.</sub>
+</div>
+
+---
+
+<div align="center">
+
+## SOBRE O DESENVOLVEDOR
+
+</div>
+
+Sou **Thiago Pimentel**, formado em **Análise e Desenvolvimento de Sistemas**. Atuo na implantação de sistemas da **NoPaper / Ágape Consultoria**, incluindo ambientes **V1 e V3**, e desenvolvo soluções próprias para facilitar tarefas, melhorar fluxos de trabalho e tornar dados mais acessíveis.
+
+- **Inteligência Artificial e Machine Learning:** pós-graduação em andamento.
+- **Cibersegurança:** formação especializada pela InfoSec.
+- **Empreendedorismo:** fundador da Stando, iniciativa independente de tecnologia.
+
+<div align="center">
+
+> **Tecnologia boa é aquela que descomplica.**
+
+</div>
+
+---
+
+<div align="center">
+
+## CONTRIBUIÇÕES E CONTATO
+
+Tem uma sugestão ou encontrou uma melhoria? Contribuições são bem-vindas nos projetos que estiverem abertos à colaboração.
+
+[**Ver repositórios**](https://github.com/PimenThago?tab=repositories) · [**Abrir perfil**](https://github.com/PimenThago)
+
+<img src="https://img.shields.io/github/followers/PimenThago?style=flat-square&logo=github&label=Seguidores&color=0284c7" alt="Seguidores do GitHub" />
+
+<sub>Perfil independente. Não representa um canal oficial da NoPaper ou da Ágape Consultoria. Publicações respeitam permissões e confidencialidade.</sub>
+
+<br/><br/>
+
+<img src="./assets/footer.svg" alt="Cloud Lab | Desenvolvendo soluções que descomplicam" width="100%" />
 
 </div>
