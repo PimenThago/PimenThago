@@ -16,25 +16,25 @@
 
 ## 👋 Sobre mim
 
-Sou **Thiago Pimentel**, formado em **Análise e Desenvolvimento de Sistemas**, com experiência em implantação de sistemas corporativos, desenvolvimento de soluções digitais, automação de processos, inteligência artificial generativa e análise de dados.
+Olá sou **Thiago Pimentel**, beleza!
 
-Atuo com sistemas da **NoPaper / Ágape Consultoria**, incluindo **V1 e V3**, e utilizo desafios do cotidiano como ponto de partida para criar ferramentas que simplificam tarefas, melhoram fluxos de trabalho e facilitam o acesso a informações.
+Atuando com sistemas da **NoPaper / Ágape Consultoria**, incluindo **V1 e V3** sistemas voltado a abertura, protocolos, tramitações e assinaturas digitais tanto para administrativo quanto legislativo, com desafios do cotidiano como ponto de partida para criar ferramentas que simplificam tarefas, melhoram fluxos de trabalho e facilitam o acesso a informações.
 
 - 🤖 Pós-graduação em **Inteligência Artificial e Machine Learning** em andamento.
 - 🛡️ Formação especializada em **Cibersegurança pela InfoSec**.
 - 🚀 Fundador da **Stando**, iniciativa independente na área de tecnologia.
-- 💡 Minha filosofia: **tecnologia boa é aquela que descomplica**.
+- 💡 Com a filosofia: **tecnologia boa é aquela que descomplica**.
 
-## 🧰 O que você encontra aqui
+## 🧰 O que você vai encontra aqui
 
-| Área | O que desenvolvo |
-| :-- | :-- |
-| ⚙️ **Automações** | Scripts e fluxos para reduzir atividades repetitivas. |
-| 📊 **Dashboards** | Painéis e relatórios visuais acessíveis pelo navegador. |
-| 🌐 **Web Apps** | Ferramentas simples para uso no dia a dia. |
-| 🏭 **V1 / V3** | Utilitários auxiliares para rotinas com sistemas corporativos. |
-| 🤖 **IA aplicada** | Experimentos e soluções com inteligência artificial generativa. |
-| 🧪 **Laboratório** | Protótipos, melhorias e projetos abertos à colaboração. |
+|     Área       | O que desenvolvo                                                |
+|     :--        |                      :--                                        |
+| **Automações** | Scripts e fluxos para reduzir atividades repetitivas.           |
+| **Dashboards** | Painéis e relatórios visuais acessíveis pelo navegador.         |
+| **Web Apps**   | Ferramentas simples para uso no dia a dia.                      |
+| **V1 / V3**     | Utilitários auxiliares para rotinas com sistemas corporativos. |
+| **IA aplicada** | Experimentos e soluções com inteligência artificial generativa.|
+| **Laboratório** | Protótipos, melhorias e projetos abertos à colaboração.        |
 
 ## 🚀 Projetos em destaque
 
